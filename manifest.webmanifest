@@ -1,0 +1,12 @@
+{
+  "name": "Low Poly Racer",
+  "short_name": "Racer",
+  "description": "3D-Rennspiel mit realistischer Landschaft und Low-Poly-Autos",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b121b",
+  "theme_color": "#0b121b",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
